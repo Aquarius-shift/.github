@@ -2,18 +2,19 @@
 
 Practice debugging with small, fictional projects from [kumbha.tech](https://kumbha.tech). Each lab starts with a working example and a few open audit tickets. Pick any topic and work at your own pace.
 
-## Choose a lab
+## Browse by topic
 
-| Area | Assignment |
+[Explore all labs](https://github.com/orgs/Aquarius-shift/repositories?q=topic:debug-lab) or pick an area to practice.
+
+| Topic | Questions to explore |
 | --- | --- |
-| Git | [Paper Harbor](https://github.com/Aquarius-shift/lab-git-secret-and-binary-history) · Review a release after a cleanup. |
-| Databases | [Storefront images](https://github.com/Aquarius-shift/lab-db-buffer-blobs) · Investigate slow catalog responses. |
-| Authentication | [Account sessions](https://github.com/Aquarius-shift/lab-auth-session-jwt-splitbrain) · Check what happens after sign-out. |
-| Authorization | [Task and shop permissions](https://github.com/Aquarius-shift/lab-auth-idor-and-missing-rbac) · Test the boundaries between accounts. |
-| AI engineering | [Subtask generator](https://github.com/Aquarius-shift/lab-ai-retired-model-comma-split) · Diagnose unreliable output from a simulated provider. |
-| Frontend | [Weather card](https://github.com/Aquarius-shift/lab-react-leaked-key-dom-mutation) · Review a search experience before release. |
-| Embedded systems | [Track Finch](https://github.com/Aquarius-shift/lab-embedded-timer0-pwm-and-fake-iot) · Measure a robot's stopping time on a simulated bench. |
-| Packaging | [Copper Kite](https://github.com/Aquarius-shift/lab-repo-packaging-and-eol-deps) · Prepare a reproducible source distribution. |
+| [Git](https://github.com/orgs/Aquarius-shift/repositories?q=topic:git) | What can someone recover from Git history? |
+| [Databases](https://github.com/orgs/Aquarius-shift/repositories?q=topic:databases) | How do storage choices affect response times and payload sizes? |
+| [Authentication and authorization](https://github.com/orgs/Aquarius-shift/repositories?q=topic:auth) | Who can access a resource, and when should that access end? |
+| [AI engineering](https://github.com/orgs/Aquarius-shift/repositories?q=topic:ai-engineering) | How does an application handle unexpected model responses or outages? |
+| [Frontend](https://github.com/orgs/Aquarius-shift/repositories?q=topic:frontend) | What reaches the browser, and how does the interface respond to user input? |
+| [Embedded systems](https://github.com/orgs/Aquarius-shift/repositories?q=topic:embedded) | How do hardware settings affect timing and control? |
+| [Packaging](https://github.com/orgs/Aquarius-shift/repositories?q=topic:packaging) | Can someone reproduce a build from a clean checkout? |
 
 ## How to practice
 
